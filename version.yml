@@ -1,0 +1,8 @@
+version: 1.0.0
+name: DemoRepo2
+description: A demo repository to showcase YAML usage.
+maintainers:
+  - name: Alice Example
+    email: alice@example.com
+  - name: Bob Example
+    email: bob@example.com
